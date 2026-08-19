@@ -1,0 +1,44 @@
+<main class="editor">
+
+  <app-figura-datos
+    [figura]="figura">
+  </app-figura-datos>
+
+
+  <app-movimiento
+
+    [figura]="figura"
+
+    (posicionCambiada)="
+      actualizarPosicion($event)
+    ">
+
+  </app-movimiento>
+
+
+  <app-figura-control
+
+    [size]="figura.size"
+
+    [color]="figura.color"
+
+    [visible]="figura.visible"
+
+
+    (sizeCambiado)="
+      actualizarTamano($event)
+    "
+
+
+    (colorCambiado)="
+      actualizarColor($event)
+    "
+
+
+    (visibilidadCambiada)="
+      actualizarVisibilidad($event)
+    ">
+
+  </app-figura-control>
+
+</main>
